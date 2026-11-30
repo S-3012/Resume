@@ -1,0 +1,7 @@
+[build]
+  command = "npm run build"
+  publish = "build"
+
+[build.environment]
+  # react-scripts 5 (Create React App) is not tested against newer Node releases
+  NODE_VERSION = "22"
