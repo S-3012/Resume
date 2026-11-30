@@ -1,0 +1,10 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Small print/PDF helper to make the resume print nicely */
+@media print {
+  body * { visibility: hidden; }
+  #resume-root, #resume-root * { visibility: visible; }
+  #resume-root { position: absolute; left: 0; top: 0; width: 100%; }
+}
